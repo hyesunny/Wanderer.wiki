@@ -63,3 +63,7 @@
 최종 데모 영상 촬영
 
 ![](http://imagizer.imageshack.us/a/img922/5856/LKJ1Sx.jpg)
+
+
+최종 데모 영상
+[demo video](https://youtu.be/cKkBqrcVeLU)
